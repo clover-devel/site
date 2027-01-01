@@ -30,13 +30,10 @@
       <nav class="navbar-menu" id="main-menu" aria-label="Main menu">
         <ul>
           <li><a class="active" href="#home">Home</a></li>
-          <li><a href="#whats-new">What is new</a></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#editions">Editions</a></li>
-          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="#features">For users</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#news">News</a></li>
           <li><a href="#download">Download</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#repository">Repository</a></li>
         </ul>
         <a class="btn btn-sm btn-soft" href="../index.html" hreflang="pt-BR" lang="pt-BR">Português</a>
         <a class="btn btn-sm" href="https://github.com/clover-devel/clover" target="_blank" rel="noopener">GitHub ↗</a>
@@ -68,22 +65,116 @@
       </div>
     </section>
 
-        <section class="section section-novidades" id="whats-new">
+    <section class="section section-portals" id="community">
+      <div class="container">
+        <div class="section-head portal-heading">
+          <span class="badge badge-accent">Community and system</span>
+          <h2>What are you looking for?</h2>
+          <p>Choose a path: learn about Clover, find help using it or take part in its development.</p>
+          <label class="portal-search">
+            <span>Search shortcuts</span>
+            <input id="portal-search" type="search" autocomplete="off" placeholder="For example: install, contribute, security" aria-controls="portal-links">
+          </label>
+          <p class="portal-search-status" id="portal-search-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="portal-grid" id="portal-links">
+          <section class="portal-column" aria-labelledby="portal-community-title">
+            <h2 id="portal-community-title">The community</h2>
+            <p class="portal-intro">People who use, test and build Clover together.</p>
+            <a class="portal-link" data-search="manifesto philosophy principles users free software community" href="https://github.com/clover-devel/clover/blob/main/docs/en/manifesto-clover.md">
+              <span class="portal-icon" aria-hidden="true">✳</span>
+              <span><strong>Our philosophy</strong><small>Project principles and our commitment to users.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="portal-link" data-search="contribute source code pull request issue translation tests documentation" href="https://github.com/clover-devel/clover/blob/main/docs/en/contributing.md">
+              <span class="portal-icon" aria-hidden="true">⌘</span>
+              <span><strong>Get involved and contribute</strong><small>How to test, report issues, translate and submit improvements.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="portal-link" data-search="conduct respect inclusion discrimination safety community" href="https://github.com/clover-devel/clover/blob/main/docs/en/code-of-conduct.md">
+              <span class="portal-icon" aria-hidden="true">♡</span>
+              <span><strong>Code of Conduct</strong><small>A respectful, safe space that welcomes everyone.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="portal-link" data-search="people team maintainers organization community contact fluxer" href="#team">
+              <span class="portal-icon" aria-hidden="true">◎</span>
+              <span><strong>People and community</strong><small>Meet the team and find project channels.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↓</span>
+            </a>
+          </section>
+
+          <section class="portal-column" aria-labelledby="portal-system-title">
+            <h2 id="portal-system-title">The operating system</h2>
+            <p class="portal-intro">Downloads, documentation and information to keep Clover working.</p>
+            <a class="portal-link" data-search="support help user documentation questions issues install troubleshooting" href="https://github.com/clover-devel/clover/tree/main/docs/en">
+              <span class="portal-icon" aria-hidden="true">?</span>
+              <span><strong>User support</strong><small>Installation, usage, maintenance and troubleshooting guides.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="portal-link" data-search="download iso desktop summit editions install" href="#download">
+              <span class="portal-icon" aria-hidden="true">↓</span>
+              <span><strong>Download Clover</strong><small>Choose Desktop or Summit and verify release files.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="portal-link" data-search="security updates notices changelog versions repository apt signatures" href="#news">
+              <span class="portal-icon" aria-hidden="true">◇</span>
+              <span><strong>Updates and security</strong><small>Release notes, ISO integrity and the signed repository.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="portal-link" data-search="packages repository apt manifest sources code github downloads" href="#repository">
+              <span class="portal-icon" aria-hidden="true">▤</span>
+              <span><strong>More about Clover</strong><small>Packages, source code, editions and organization.</small></span>
+              <span class="portal-arrow" aria-hidden="true">↓</span>
+            </a>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-news" id="news">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge badge-primary">Open project</span>
+          <h2>Project news and activity</h2>
+          <p>Follow releases, code changes and the community's ongoing work.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card">
+            <span class="news-mark" aria-hidden="true">01</span>
+            <div><h3>Releases and changes</h3><p>Read the version history and find published downloads.</p>
+              <a href="https://github.com/clover-devel/clover/releases">View releases and notes <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="news-card">
+            <span class="news-mark" aria-hidden="true">02</span>
+            <div><h3>Public development</h3><p>Issues, reviews and code changes are tracked on GitHub.</p>
+              <a href="https://github.com/clover-devel/clover">Explore the repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="news-card">
+            <span class="news-mark" aria-hidden="true">03</span>
+            <div><h3>Packages and updates</h3><p>Check the package manifest, backports policy and APT signatures.</p>
+              <a href="#repository">Visit the APT repository <span aria-hidden="true">↓</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-novidades" id="whats-new">
       <div class="container">
         <div class="section-head">
           <span class="badge badge-accent">What is new in {{CLOVER_VERSION}}</span>
           <h2>What arrived in Clover</h2>
-          <p>Clover Fluent as the default look, noise reduction in Clover Sound, page-based welcome and new GTK 3 panels.</p>
+          <p>Flat Remix Green as the default, Firefox Stable, noise reduction in Clover Sound, page-based welcome and new GTK 3 panels.</p>
         </div>
         <div class="feature-row">
           <div class="feature-text">
-            <h2>Clover Fluent: the new default theme</h2>
-            <p>Desktop and Summit now start with <strong>Clover Fluent</strong> instead of the Breeze-based Clover Breath. The look uses Plasma, Kvantum, Aurorae, Fluent icons and GTK 3/4 with the Clover teal palette, in light and dark modes.</p>
-            <p><strong>Clover Themes</strong> brings five BigLinux-style layouts (<em>Classic</em>, <em>Modern</em>, <em>Next-G</em>, <em>Vanilla</em> and <em>K-Unity</em>) and the wallpaper picker. The default wallpaper in Plasma, GRUB 2 and SDDM is <strong>Coast of Emerald</strong>. Clover Breath and Breeze remain one click away.</p>
+            <h2>Flat Remix Green: the new default theme</h2>
+            <p>Desktop and Summit now start with <strong>Flat Remix Green Light</strong>, including Flat Remix GTK/icons, KDE schemes and local Aurorae decorations. Plasma and Qt widgets use Breeze; Flat Remix has no Kvantum theme. Green Dark and Darkest are also available, and Clover Fluent remains an alternative.</p>
+            <p><strong>Clover Themes</strong> brings five BigLinux-style layouts (<em>Classic</em>, <em>Modern</em>, <em>Next-G</em>, <em>Vanilla</em> and <em>K-Unity</em>) and the wallpaper picker. The default wallpaper in Plasma, GRUB 2 and SDDM is <strong>Coast of Emerald</strong>.</p>
             <a class="btn btn-primary" href="#wallpapers">See themes and wallpapers</a>
           </div>
           <div class="feature-media">
-            <img src="../assets/wallpaper-coast-of-emerald.jpg" alt="Coast of Emerald wallpaper, the Clover Fluent default in Plasma, GRUB and SDDM" width="1280" height="720" loading="lazy">
+            <img src="../assets/wallpaper-coast-of-emerald.jpg" alt="Coast of Emerald wallpaper, the Clover default in Plasma, GRUB and SDDM" width="1280" height="720" loading="lazy">
           </div>
         </div>
         <div class="feature-row media-left">
@@ -168,7 +259,7 @@
           <div class="feature-text">
             <h2>Work, study and multimedia offline</h2>
             <p><strong>LibreOffice</strong> comes preinstalled on Clover Summit, with Word-compatible fonts and the Portuguese language pack. HomeBank, KeePassXC, OCR and scanning install with one click from Sucuri.</p>
-            <p>Firefox ESR already includes the <em>Work &amp; Study</em> bookmarks folder. For development and multimedia, the <code>clover-devel</code>, <code>clover-multimedia</code> and <code>clover-gaming</code> metapackages install GCC, Rust, Python, Node.js, VLC, FFmpeg, OBS, Vulkan and Wine from the signed APT repository.</p>
+            <p>Firefox Stable comes from Mozilla's signed official repository and includes the <em>Work &amp; Study</em> bookmarks folder. For development and multimedia, the <code>clover-devel</code>, <code>clover-multimedia</code> and <code>clover-gaming</code> metapackages install GCC, Rust, Python, Node.js, VLC, FFmpeg, OBS, Vulkan and Wine from the signed APT repository.</p>
             <a class="btn btn-primary" href="#download">Download Clover</a>
           </div>
           <div class="feature-media">
@@ -255,7 +346,7 @@
             <div class="card-body">
               <span class="badge badge-primary">Desktop</span>
               <h3 class="card-title">KDE Plasma 6 on X11</h3>
-              <p><code>plasmax11</code> session, SDDM with the Coast of Emerald wallpaper, Clover Fluent as the default theme (light and dark) with Plasma, Kvantum, Aurorae, CloverFluent icons and the Clover clover in menus. Clover Breath and Breeze stay available.</p>
+              <p><code>plasmax11</code> session, SDDM with Coast of Emerald and Flat Remix Green Light as the default: Breeze for Plasma/Qt widgets and Flat Remix Aurorae. Green Dark/Darkest and Clover Fluent remain available.</p>
             </div>
           </article>
           <article class="card">
@@ -305,7 +396,7 @@
               <ul class="ticks">
                 <li>ISO <code>clover-amd64.iso</code></li>
                 <li>KDE Plasma 6, Dolphin, Konsole, Kate</li>
-                <li>LibreOffice, Firefox ESR and KDE Discover</li>
+                <li>LibreOffice, Firefox Stable and KDE Discover</li>
               </ul>
               <div class="card-actions">
                 <a class="btn btn-primary" href="https://github.com/clover-devel/clover/releases/latest/download/clover-amd64.iso">Download ISO</a>
@@ -335,7 +426,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Wallpapers</h2>
-          <p>There are 47 Clover wallpapers in the base package, plus the Manjaro Breath wallpapers. With the <strong>Clover Fluent</strong> theme, the default in Plasma, GRUB 2 and on the SDDM login screen is <strong>Coast of Emerald</strong>. All 47 are in the KDE wallpaper picker, including Foxy, Emerald Coast, Bliss, Lake, Yosemite Valley (day and night), Noronha, Snowfall, Sugarloaf and the Clover Fluent theme wallpaper.</p>
+          <p>There are 47 Clover wallpapers in the base package, plus the Manjaro Breath wallpapers. The default in Plasma, GRUB 2 and on the SDDM login screen is <strong>Coast of Emerald</strong>, also available in the KDE wallpaper picker alongside Foxy, Emerald Coast, Bliss, Lake, Yosemite Valley (day and night), Noronha, Snowfall, Sugarloaf and the Clover Fluent wallpaper.</p>
         </div>
         <div class="gallery">
           <figure class="wp-card">
